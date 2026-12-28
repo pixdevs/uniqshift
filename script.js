@@ -334,7 +334,7 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
 
 
 
-        if (targetId === '#contact') {
+        if (targetId === '#contact' && !anchor.closest('.hero__actions')) {
 
             goToContact(e);
 
