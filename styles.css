@@ -680,12 +680,6 @@ section {
 }
 
 /* ===== StrategiQ ===== */
-@media (min-width: 969px) and (max-width: 1200px) {
-    .strategiq__menu {
-        gap: clamp(var(--spacing-sm), 15vw - 8rem, var(--spacing-lg));
-    }
-}
-
 .strategiq .hero__title {
     margin-bottom: var(--spacing-sm);
 }
